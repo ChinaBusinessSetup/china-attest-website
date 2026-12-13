@@ -1,26 +1,22 @@
-China Attest 网站完整源文件备份
-日期：2026-11-04
-已发布版本：68
+ChinaAttest V70 — English Only
 
-打开方法：
-1. 完整解压 ZIP，请勿在压缩软件内部直接打开页面。
-2. 打开 ChinaAttest-Website/dist/index.html。
-3. 保留全部文件及目录结构，Language 菜单可进入对应语言页面。
-
-包含最新的页脚、服务名称、客户评论名称、多语言更新、城市页面及本地相对路径修复。
-语言：英文、西语、法语、德语、葡语、俄语、阿拉伯语。
-
-咨询表单提交、WhatsApp 与邮箱链接需要联网。表单发送建议使用已发布网站或本地 HTTP 预览。
-
-本地 HTTP 预览（需要 Python）：
-在 ChinaAttest-Website 文件夹打开终端并运行：
+唯一基准：ChinaAttest-Website-Source-V69-Hangzhou-Links-Byline.zip
+完整解压后，在项目目录运行：
 python3 -m http.server 8765 --directory dist
-然后访问 http://localhost:8765/
+打开 http://localhost:8765/
 
-维护翻译（需要 Python 和 lxml）：
-python3 scripts/build-locales.py
-python3 scripts/check-locales.py
+维护构建（Python 3.9+）：
+python3 -m pip install -r requirements.txt
+python3 scripts/build-english.py
+python3 scripts/check-english.py
+python3 scripts/check-guides-pagination.py
+python3 scripts/check-discovery.py
 
-完整文件包括 dist 页面与资源、翻译词库、维护脚本和现有托管配置。
-不包含 Git 凭据、Git 历史或临时预览文件。
-源代码版本：0d9ab3840e6885217bb8ebb08c327866bafc4379
+英文 URL、正文、SEO 元数据、联系入口和资源沿用 V69。
+网站不再提供语言切换或自动语言跳转。构建只生成英文内容。
+博客搜索需通过 HTTP 预览运行，直接 file:// 打开时浏览器可能阻止 JSON 请求。
+指南卡片维护 scripts/guides-source.html；城市文章维护 scripts/*-guide-source.html。
+正常构建会校验 V69 英文内容基线。以后有意修改正文或 SEO 时，审阅后同步更新 scripts/english-baseline.json；共享资源变更同步更新 asset-baseline.json。不要为消除失败而直接重建基线。
+联系表单的真实投递依赖原有第三方服务和网络；本次未发送真实咨询。
+托管目录仍是 dist，未发布或修改线上网站。
+完整修改与测试记录见 V70-CHANGE-REPORT.txt。

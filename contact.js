@@ -1,6 +1,4 @@
-(() => {
-  const t = text => (window.siteTranslations || {})[text] || text;
-  const form = document.querySelector('#contact-inquiry');
+(() => {  const form = document.querySelector('#contact-inquiry');
   if (!form) return;
   const message = form.elements.message;
   message.addEventListener('input', () => {
@@ -12,9 +10,9 @@
       const toast = document.querySelector('#toast');
       try {
         await navigator.clipboard.writeText(value);
-        toast.textContent = `${t('Copied:')} ${value}`;
+        toast.textContent = `${'Copied:'} ${value}`;
       } catch {
-        toast.textContent = `${t('Email us at')} ${value}`;
+        toast.textContent = `${'Email us at'} ${value}`;
       }
       toast.hidden = false;
       setTimeout(() => { toast.hidden = true; }, 6000);
@@ -29,7 +27,7 @@
     if (sending || !form.reportValidity()) return;
     sending = true;
     button.disabled = true;
-    button.textContent = t('Sending…');
+    button.textContent = 'Sending…';
     form.setAttribute('aria-busy', 'true');
     result.hidden = true;
     result.removeAttribute('data-error');
@@ -48,7 +46,7 @@
         error.rateLimited = response.status === 429;
         throw error;
       }
-      result.textContent = t('Thank you! Your enquiry has been submitted to China Attest. We will reply to the email address you provided.');
+      result.textContent = 'Thank you! Your enquiry has been submitted to China Attest. We will reply to the email address you provided.';
       // Keep any edits made while the request was in progress.
       const unchanged = ['name', 'email', 'service', 'message'].every(name =>
         form.elements[name].value === data.get(name)
@@ -60,8 +58,8 @@
     } catch (error) {
       result.dataset.error = 'true';
       result.textContent = error.rateLimited
-        ? t('Too many submissions. Please wait a few minutes before trying again, or email chinaattest.team@gmail.com.')
-        : t('We could not confirm your submission. Your details are still here. Please try again, or email chinaattest.team@gmail.com.');
+        ? 'Too many submissions. Please wait a few minutes before trying again, or email chinaattest.team@gmail.com.'
+        : 'We could not confirm your submission. Your details are still here. Please try again, or email chinaattest.team@gmail.com.';
     } finally {
       clearTimeout(timeout);
       sending = false;

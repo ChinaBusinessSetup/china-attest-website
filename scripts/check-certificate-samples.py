@@ -2,11 +2,11 @@ from pathlib import Path
 from lxml import html
 from urllib.parse import urljoin,urlsplit,unquote
 import json,hashlib,xml.etree.ElementTree as ET
-ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist';PAGE='police-certificate-format.html';URL='https://chinaattest.com/'+PAGE;t=html.parse(str(D/PAGE));source=html.parse(str(ROOT/'scripts/certificate-samples-source.html'))
-TITLE='China Police Certificate Samples & Notarization Guide | China Attest';H1='China Police Certificate Samples: What the Certificate and Notarial Document Look Like';DESC='See real samples of China police clearance certificates, notarial certificates, and apostilles. Understand document formats for US, Canada, UK, Australia and more.'
+ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist';PAGE='china-police-certificate-samples.html';URL='https://chinaattest.com/'+PAGE;t=html.parse(str(D/PAGE));source=html.parse(str(ROOT/'scripts/certificate-samples-source.html'))
+TITLE='China Police Certificate Samples | China Attest';H1='China Police Certificate Samples: What the Certificate and Notarial Document Look Like';DESC='Explore China police certificate samples and see what the certificate and its related notarial document look like.'
 assert t.xpath('//title/text()')==[TITLE] and t.xpath('//meta[@name="description"]/@content')==[DESC]
 assert t.xpath('//h1/text()')==[H1] and t.xpath('//link[@rel="canonical"]/@href')==[URL]
-assert t.xpath('//meta[@name="robots"]/@content')==['index,follow'] and len(t.xpath('//link[@hreflang]'))==8
+assert t.xpath('//meta[@name="robots"]/@content')==['index,follow'] and len(t.xpath('//link[@hreflang]'))==0
 body=t.xpath('//section[contains(concat(" ",@class," ")," certificate-samples ")]')[0]
 assert html.tostring(body)==html.tostring(source.xpath('//section[contains(concat(" ",@class," ")," certificate-samples ")]')[0])
 ids=['overview','police-vs-notarial','police-sample','notarial-samples','apostille','important-things','faq','official-sources'];assert [e.get('id') for e in body.xpath('./section[@id]')]==ids

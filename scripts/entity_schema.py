@@ -7,9 +7,9 @@ from lxml import html,etree
 import json
 ROOT=Path(__file__).resolve().parents[1];DIST=ROOT/'dist'
 ORIGIN='https://chinaattest.com';ORG=ORIGIN+'/#organization';SITE=ORIGIN+'/#website'
-LANGS=('en','es','fr','de','pt','ru','ar')
+LANGS=('en',)
 SERVICES=json.loads((ROOT/'scripts/service-schema.json').read_text())
-CAT={x['id']:x['text'] for x in json.loads((ROOT/'scripts/locale-source.json').read_text())}
+CAT=json.loads((ROOT/'scripts/service-descriptions.json').read_text())
 
 def company():
  home=html.parse(str(DIST/'index.html'));contact=html.parse(str(DIST/'contact.html'))
@@ -20,7 +20,7 @@ def company():
  return {'@type':'Organization','@id':ORG,'name':'China Attest','url':ORIGIN+'/','logo':ORIGIN+'/'+logos[0],'telephone':phone,'email':email}
 
 def add_entity_schema(t,page):
- rel=page.relative_to(DIST).as_posix();parts=rel.split('/');lang=parts[0] if parts[0] in LANGS[1:] else 'en';source=rel if lang=='en' else '/'.join(parts[1:])
+ rel=page.relative_to(DIST).as_posix();source=rel
  for s in list(t.xpath('//script[@data-entity-schema]')):s.getparent().remove(s)
  # Only enrich existing company Organization nodes. Do not change other schema fields.
  for script in t.xpath('//script[@type="application/ld+json"]'):
@@ -41,7 +41,7 @@ def add_entity_schema(t,page):
   labels=t.xpath('//nav[@class="breadcrumb-nav"]//li[@aria-current="page"]/span[@class="breadcrumb-label"]')
   if len(labels)!=1:raise ValueError('Service must have its existing visible service name: '+rel)
   name=' '.join(''.join(labels[0].itertext()).split());key=SERVICES[source]['description_id']
-  description=CAT[key] if lang=='en' else json.loads((DIST/'i18n'/f'{lang}.json').read_text())[key]
+  description=CAT[key]
   canonical=t.xpath('//head/link[@rel="canonical"]/@href')
   if len(canonical)!=1 or not canonical[0].startswith(ORIGIN+'/'):raise ValueError('Service needs its own production Canonical: '+rel)
   graph=[{'@type':'Service','@id':canonical[0]+'#service','name':name,'serviceType':name,'url':canonical[0],'description':description,'provider':{'@id':ORG}}]

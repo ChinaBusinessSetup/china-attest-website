@@ -9,7 +9,7 @@
     ],
     "current": "About"
   },
-  "apostille-in-china/index.html": {
+  "how-to-get-an-apostille-in-china.html": {
     "type": "guide",
     "ancestors": [
       {
@@ -47,7 +47,7 @@
     ],
     "current": "Guides"
   },
-  "china-police-certificate-for-foreigners/index.html": {
+  "china-police-clearance-certificate-for-foreigners.html": {
     "type": "guide",
     "ancestors": [
       {
@@ -59,7 +59,7 @@
         "target": "blog.html"
       }
     ],
-    "current": "How to Get a China Police Clearance Certificate: A Guide for Foreigners"
+    "current": "China Police Clearance Certificate"
   },
   "contact.html": {
     "type": "contact",
@@ -85,7 +85,7 @@
     ],
     "current": "Degree Verification"
   },
-  "guide-police-beijing.html": {
+  "beijing-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -113,7 +113,7 @@
       "current": "Beijing"
     }
   },
-  "guide-police-changsha.html": {
+  "changsha-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -141,7 +141,7 @@
       "current": "Changsha"
     }
   },
-  "guide-police-chengdu.html": {
+  "chengdu-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -169,7 +169,7 @@
       "current": "Chengdu"
     }
   },
-  "guide-police-chongqing.html": {
+  "chongqing-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -197,7 +197,7 @@
       "current": "Chongqing"
     }
   },
-  "guide-police-dalian.html": {
+  "dalian-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -225,7 +225,7 @@
       "current": "Dalian"
     }
   },
-  "guide-police-guangzhou.html": {
+  "guangzhou-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -253,7 +253,7 @@
       "current": "Guangzhou"
     }
   },
-  "guide-police-hangzhou.html": {
+  "hangzhou-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -281,7 +281,7 @@
       "current": "Hangzhou"
     }
   },
-  "guide-police-huizhou.html": {
+  "huizhou-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -323,7 +323,7 @@
     ],
     "current": "Other Cities"
   },
-  "guide-police-sanya.html": {
+  "sanya-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -351,7 +351,7 @@
       "current": "Sanya"
     }
   },
-  "guide-police-shanghai.html": {
+  "shanghai-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -379,7 +379,7 @@
       "current": "Shanghai"
     }
   },
-  "guide-police-shenyang.html": {
+  "shenyang-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -407,7 +407,7 @@
       "current": "Shenyang"
     }
   },
-  "guide-police-shenzhen.html": {
+  "shenzhen-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -435,7 +435,7 @@
       "current": "Shenzhen"
     }
   },
-  "guide-police-suzhou.html": {
+  "suzhou-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -463,7 +463,7 @@
       "current": "Suzhou"
     }
   },
-  "guide-police-tianjin.html": {
+  "tianjin-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -491,7 +491,7 @@
       "current": "Tianjin"
     }
   },
-  "guide-police-wuhan.html": {
+  "wuhan-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -519,7 +519,7 @@
       "current": "Wuhan"
     }
   },
-  "guide-police-xiamen.html": {
+  "xiamen-police-clearance-certificate-for-foreigners.html": {
     "type": "city",
     "ancestors": [
       {
@@ -603,7 +603,7 @@
     ],
     "current": "How to Apply for a China Police Clearance Certificate"
   },
-  "police-certificate-format.html": {
+  "china-police-certificate-samples.html": {
     "type": "standalone_resource",
     "ancestors": [
       {

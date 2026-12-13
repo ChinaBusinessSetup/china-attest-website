@@ -1,0 +1,105 @@
+### 完整重建
+PASS: 118 original English paths; unchanged metadata, main text and JSON-LD (WebSite language narrowed to English); 4865 local references and anchors; shared asset hashes and CSS URLs.
+Guides: 19 original articles; 9/page; 3 main archive pages; 8 archive pages including categories.
+Discovery: 31 sitemap URLs; 0 exclusions; dist/sitemap.xml and dist/robots.txt generated.
+
+### check-beijing.py: exit 0
+PASS: one English Beijing URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-certificate-samples.py: exit 0
+PASS: samples19th card, one existing URL,8 sections,10 visible FAQs,8 TOC anchors,5 sample images with complete user-supplied notarial and Apostille examples/alt/captions/dimensions/lazy loading; article SEO/author/modified/breadcrumb/Sitemap/indexability and real internal targets.
+
+### check-changsha.py: exit 0
+PASS: one English Changsha URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-chengdu.py: exit 0
+PASS: one English Chengdu URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-chongqing.py: exit 0
+PASS: one English Chongqing URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-city-migration.py: exit 0
+PASS: 16 source + published protected body snapshots; SEO/schema/canonical; keyword plans; no old internal URL; Other Cities and static assets byte-identical.
+
+### check-dalian.py: exit 0
+PASS: one English Dalian URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-discovery.py: exit 0
+PASS: dist/sitemap.xml XML parsed; 31 canonical URLs; 0 duplicates, invalid URLs, redirect or noindex entries.
+PASS: sitemap languages en 31
+PASS: robots source equals dist; normal pages and 44 referenced resource URLs crawlable; 0 source exclusions.
+
+### check-english.py: exit 0
+PASS: 118 original English paths; unchanged metadata, main text and JSON-LD (WebSite language narrowed to English); 4865 local references and anchors; shared asset hashes and CSS URLs.
+
+### check-guangzhou.py: exit 0
+PASS: one English Guangzhou URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-guides-pagination.py: exit 0
+PASS: 19 source articles retained exactly once in main archive, 9/page, 8 static main/category pages; self Canonicals, unique meta, plain HTML links, boundary/current states, no noindex.
+PASS: generated archives have only real English hreflang targets; all archives are English only. Window/ellipsis logic verified through25 pages.
+
+### check-hangzhou.py: exit 0
+PASS: one English Hangzhou URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-huizhou.py: exit 0
+PASS: one English Huizhou URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-sanya.py: exit 0
+PASS: one English Sanya URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-shanghai.py: exit 0
+PASS: one English Shanghai URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-shenyang.py: exit 0
+PASS: one English Shenyang URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-shenzhen.py: exit 0
+PASS: one English Shenzhen URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-suzhou.py: exit 0
+PASS: one English Suzhou URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-tianjin.py: exit 0
+PASS: one English Tianjin URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-wuhan.py: exit 0
+PASS: one English Wuhan URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### check-xiamen.py: exit 0
+PASS: one English Xiamen URL, exact supplied8 sections +FAQ/CTA; two existing entry points reach the same page.
+PASS: correct metadata, indexability, English-only hreflang/Sitemap rules, matching visible/BreadcrumbList path and official Article URLs.
+PASS: all17 city links/order unchanged;102 existing localized counterpart files preserved without translation.
+
+### 本地新页面 HTTP 检查
+16/16 返回200。此项不验证线上部署或301。

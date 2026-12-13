@@ -1,6 +1,6 @@
-"""Generate only BreadcrumbList from final static, localized breadcrumb HTML.
+"""Generate only BreadcrumbList from final static English breadcrumb HTML.
 Existing schema blocks are never edited here. Generated blocks are removed
-before translation on the next build and re-derived from the translated DOM.
+on the next build and re-derived from the English DOM.
 """
 from pathlib import Path
 from urllib.parse import urljoin,urlsplit,urlunsplit,unquote
@@ -57,6 +57,11 @@ def add_breadcrumb_schema(t,page):
   entry={'@type':'ListItem','position':position,'name':name}
   if position==len(items):
    if item.get('aria-current')!='page' or item.xpath('.//a'):raise ValueError('Final breadcrumb must be the unlinked current page: '+str(page))
+   if page.relative_to(DIST).as_posix()=='china-police-clearance-certificate-for-foreigners.html':
+    canonical=t.xpath('//head/link[@rel="canonical"]/@href')
+    expected=ORIGIN+'/china-police-clearance-certificate-for-foreigners.html'
+    if canonical!=[expected]:raise ValueError('Police guide Canonical mismatch')
+    entry['item']=expected
   else:
    links=item.xpath('./a[@href]')
    if len(links)!=1:raise ValueError('Ancestor needs one actual HTML link: '+str(page))

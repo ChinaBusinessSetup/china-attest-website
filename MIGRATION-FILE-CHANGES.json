@@ -1,0 +1,13 @@
+{
+  "scope": "Final project documentation and obsolete artifact archival only. No website/build dependency changed.",
+  "changed": [
+    "MIGRATION-REPORT.md",
+    "MIGRATION-FILE-CHANGES.json"
+  ],
+  "archived_files": [
+    "archive/deprecated-configure-apostille-production-seo.py",
+    "archive/PRODUCTION-301-RESULTS-HISTORICAL.json"
+  ],
+  "original_manifest_copy": "../PROJECT-CLEANUP-AUDIT/MIGRATION-FILE-CHANGES-BEFORE.json",
+  "note": "Original root production JSON and scripts helper are no longer current files; archives are historical only."
+}

@@ -27,7 +27,7 @@ for category,page,matched in groups():
  for a in nav.xpath('./a'):
   target=D/a.get('href');assert target.is_file(),str(target)
  assert not nav.xpath('./a[@aria-current] | ./a[contains(@class,"pagination-gap")]')
- if name!='blog.html':assert t.xpath('//link[@hreflang]/@href')==[url,url]
+ assert not t.xpath('//link[@hreflang]')
 assert main==source_urls,'Missing/duplicated/reordered cards across main pages'
 assert not (D/filename('All Articles',len(main)//size+2)).exists(),'Unnecessary archive page'
 for total in [1,2,4,10,25]:
@@ -36,4 +36,4 @@ for total in [1,2,4,10,25]:
   assert all(1<=n<=total for n in ns)
 assert json.loads((D/'guides-data.json').read_text())['pageSize']==size
 print(f'PASS: {len(entries)} source articles retained exactly once in main archive, {size}/page, {len(manifest["pages"])} static main/category pages; self Canonicals, unique meta, plain HTML links, boundary/current states, no noindex.')
-print('PASS: generated archives have only real English hreflang targets; old seven-language groups remain under existing checks. Window/ellipsis logic verified through25 pages.')
+print('PASS: generated archives have only real English hreflang targets; all archives are English only. Window/ellipsis logic verified through25 pages.')

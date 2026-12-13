@@ -21,7 +21,7 @@ def prepare():
   for rel in json.loads(manifest.read_text())['generated']:
    assert rel.startswith('blog-') and rel.endswith('.html') and '/' not in rel
    (D/rel).unlink(missing_ok=True)
- (D/'police-certificate-format.html').write_bytes((S/'certificate-samples-source.html').read_bytes())
+ (D/'china-police-certificate-samples.html').write_bytes((S/'certificate-samples-source.html').read_bytes())
  (D/'blog.html').write_bytes((S/'guides-source.html').read_bytes())
 def page_numbers(page,total):
  if total<=5:return list(range(1,total+1))
@@ -72,8 +72,6 @@ def build():
    t.xpath('//meta[@name="description"]')[0].set('content',f'Browse page {page} of '+('China Attest guides' if category=='All Articles' else category.lower()+' guides')+' for foreign nationals, including police clearance, notarization and overseas document preparation.')
    t.xpath('//link[@rel="canonical"]')[0].set('href',ORIGIN+name)
    for e in t.xpath('//link[@hreflang]'):e.getparent().remove(e)
-   for lang in ['en','x-default']:etree.SubElement(head,'link',{'rel':'alternate','hreflang':lang,'href':ORIGIN+name})
-   # Language menu intentionally links to existing translated Guides centres, not nonexistent page translations.
    ol=t.xpath('//nav[@class="breadcrumb-nav"]/ol')[0]
    for child in list(ol):ol.remove(child)
    ol.append(html.fragment_fromstring('<li><a href="index.html">Home</a></li>'))

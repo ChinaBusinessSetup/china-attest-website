@@ -1,0 +1,82 @@
+[
+  {
+    "city": "beijing",
+    "status": 200,
+    "path": "/beijing-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "changsha",
+    "status": 200,
+    "path": "/changsha-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "chengdu",
+    "status": 200,
+    "path": "/chengdu-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "chongqing",
+    "status": 200,
+    "path": "/chongqing-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "dalian",
+    "status": 200,
+    "path": "/dalian-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "guangzhou",
+    "status": 200,
+    "path": "/guangzhou-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "hangzhou",
+    "status": 200,
+    "path": "/hangzhou-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "huizhou",
+    "status": 200,
+    "path": "/huizhou-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "sanya",
+    "status": 200,
+    "path": "/sanya-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "shanghai",
+    "status": 200,
+    "path": "/shanghai-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "shenyang",
+    "status": 200,
+    "path": "/shenyang-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "shenzhen",
+    "status": 200,
+    "path": "/shenzhen-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "suzhou",
+    "status": 200,
+    "path": "/suzhou-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "tianjin",
+    "status": 200,
+    "path": "/tianjin-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "wuhan",
+    "status": 200,
+    "path": "/wuhan-police-clearance-certificate-guide.html"
+  },
+  {
+    "city": "xiamen",
+    "status": 200,
+    "path": "/xiamen-police-clearance-certificate-guide.html"
+  }
+]

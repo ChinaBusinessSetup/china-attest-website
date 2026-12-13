@@ -95,3 +95,14 @@ footer>div{min-width:0}footer .brand{width:100%;max-width:260px;padding:9px 10px
 .office-hero img{display:block;width:100%;height:auto;object-fit:contain}.hero:has(.office-hero) .hero-bottom{flex-wrap:wrap;row-gap:10px}
 @media(max-width:1000px) and (min-width:701px){.hero:has(.office-hero){grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;padding:35px 4%}.hero:has(.office-hero) h1{font-size:38px}.hero:has(.office-hero) .actions{flex-wrap:wrap;gap:12px}.hero:has(.office-hero) p{font-size:14px}}
 @media(max-width:700px){.hero:has(.office-hero){grid-template-columns:minmax(0,1fr);gap:15px;padding:28px 6% 35px}.hero:has(.office-hero) .hero-inner{padding:10px 0}.hero:has(.office-hero) h1{font-size:clamp(32px,8.6vw,43px)}.hero-art.office-hero{width:100%;height:auto;max-width:500px;margin:auto}.office-hero img{width:100%;height:auto}}
+
+/* Preserve V69 responsive English navigation. */
+@media(min-width:701px) and (max-width:1480px){header .nav-cta{display:none}}
+@media(min-width:701px) and (max-width:900px){
+ header{position:relative;min-height:90px}.nav-cta{display:none}
+ header .menu{display:block;background:none;border:1px solid var(--line);padding:5px 11px;color:var(--blue);font-size:23px}
+ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:20px 6%;z-index:20;box-shadow:0 15px 20px #173b5b18}
+ header nav.open{display:flex;align-items:stretch;flex-direction:column;gap:12px}
+ header nav>a{padding:8px 0}header .dropdown>button{padding:8px 0;width:100%;justify-content:space-between}
+ header .submenu{position:static;box-shadow:none;width:auto;border-left:2px solid var(--teal);border-top:0;margin:5px 0}
+}

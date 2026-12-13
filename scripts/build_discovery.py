@@ -74,6 +74,11 @@ def build_discovery_files():
  for url in urls:
   node=ET.SubElement(root,'{'+NS+'}url')
   ET.SubElement(node,'{'+NS+'}loc').text=url
+  source=ET.parse(ROOT/'sitemap.xml').getroot()
+  for entry in source:
+   if entry.findtext('{'+NS+'}loc')==url:
+    lastmod=entry.findtext('{'+NS+'}lastmod')
+    if lastmod:ET.SubElement(node,'{'+NS+'}lastmod').text=lastmod
  ET.indent(root,space='  ')
  ET.ElementTree(root).write(DIST/'sitemap.xml',encoding='utf-8',xml_declaration=True)
  (DIST/'robots.txt').write_text(robots,encoding='utf-8')
