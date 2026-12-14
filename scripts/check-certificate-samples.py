@@ -31,7 +31,7 @@ locs=[e.text for e in ET.parse(D/'sitemap.xml').getroot().iter() if e.tag.endswi
 text=' '.join(body.itertext());assert 'May 28, 2026' in text and 'not a statement that IRCC requires every applicant' in text and 'last two pages' in text and 'three-month validity wording' in text
 print('PASS: samples19th card, one existing URL,8 sections,10 visible FAQs,8 TOC anchors,5 sample images with complete user-supplied notarial and Apostille examples/alt/captions/dimensions/lazy loading; article SEO/author/modified/breadcrumb/Sitemap/indexability and real internal targets.')
 
-assert len(t.xpath('//img[contains(@src,"australia-uk-nz-complete.png")]'))==1
+assert len(t.xpath('//img[contains(@src,"australia-uk-nz-complete.webp")]'))==1
 assert not t.xpath('//img[contains(@src,"australia-uk-nz-page-")]')
 
 assert len(t.xpath('//img[contains(@src,"canada-complete.png")]'))==1
@@ -40,8 +40,8 @@ assert not t.xpath('//img[contains(@src,"canada-page-")]')
 assert len(t.xpath('//img[contains(@src,"us-complete.png")]'))==1
 assert not t.xpath('//img[contains(@src,"us-page-")]')
 
-assert len(t.xpath('//img[contains(@src,"apostille-france-complete.png")]'))==1
+assert len(t.xpath('//img[contains(@src,"apostille-france-complete.webp")]'))==1
 assert not t.xpath('//img[contains(@src,"apostille-france-page-")]')
 
-assert len(t.xpath('//img[contains(@src,"police-certificate-complete.png")]'))==1
+assert len(t.xpath('//img[contains(@src,"police-certificate-complete.webp")]'))==1
 assert not t.xpath('//img[contains(@src,"police-page-1.png")]')

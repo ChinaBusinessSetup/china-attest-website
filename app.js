@@ -1,3 +1,18 @@
+/* Local-file Home/Logo compatibility; HTTP(S) hrefs remain unchanged. */
+(() => {
+  if (window.location.protocol !== 'file:') return;
+  const script = document.currentScript;
+  if (!script) return;
+  const source = script.getAttribute('src').split(/[?#]/)[0];
+  const home = source.slice(0, source.lastIndexOf('/') + 1) + 'index.html';
+  document.querySelectorAll('a[href="/"]').forEach(link => {
+    if (link.textContent.trim() === 'Home' ||
+        (link.classList.contains('brand') && link.querySelector('img'))) {
+      link.setAttribute('href', home);
+    }
+  });
+})();
+/* End local-file Home/Logo compatibility. */
 const menu=document.querySelector('.menu'),nav=document.querySelector('nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});const drops=document.querySelectorAll('.dropdown');drops.forEach(drop=>drop.querySelector('button').addEventListener('click',()=>{const open=drop.classList.toggle('open');drop.querySelector('button').setAttribute('aria-expanded',String(open))}));document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation');drops.forEach(drop=>{drop.classList.remove('open');drop.querySelector('button').setAttribute('aria-expanded','false')})}});let timer;document.querySelectorAll('.wechat').forEach(button=>button.addEventListener('click',async()=>{let message;try{await navigator.clipboard.writeText('15118019493');message='WeChat number copied: 15118019493'}catch{message='Add this number in WeChat: 15118019493'}const toast=document.querySelector('#toast');toast.textContent=message;toast.hidden=false;clearTimeout(timer);timer=setTimeout(()=>toast.hidden=true,6000)}));const form=document.querySelector('#inquiry');if(form)form.addEventListener('submit',event=>{event.preventDefault();const message=['Hello China Attest, I would like to discuss my document requirements.','Service: '+document.querySelector('#service').value,'China city: '+document.querySelector('#city').value,'Destination / institution: '+document.querySelector('#destination').value,'Details: '+document.querySelector('#message').value].join('\n');const link=document.querySelector('#whatsapp-draft');link.href='https://wa.me/8615118019493?text='+encodeURIComponent(message);document.querySelector('#inquiry-result').hidden=false;link.focus()});
 
 const reviewCards=[...document.querySelectorAll('.review-slides .review-card')];if(reviewCards.length){let reviewIndex=0;const reviewMedia=matchMedia('(max-width:700px)');function renderReviews(){const count=reviewMedia.matches?1:2;reviewIndex=Math.min(reviewIndex,reviewCards.length-count);reviewCards.forEach((card,index)=>card.hidden=index<reviewIndex||index>=reviewIndex+count);document.querySelector('#review-position').textContent=(count===1?String(reviewIndex+1):`${reviewIndex+1}–${reviewIndex+count}`)+' / '+reviewCards.length}document.querySelector('#review-prev').addEventListener('click',()=>{const count=reviewMedia.matches?1:2;reviewIndex=reviewIndex===0?reviewCards.length-count:reviewIndex-1;renderReviews()});document.querySelector('#review-next').addEventListener('click',()=>{const count=reviewMedia.matches?1:2;reviewIndex=reviewIndex>=reviewCards.length-count?0:reviewIndex+1;renderReviews()});reviewMedia.addEventListener('change',renderReviews);renderReviews()}

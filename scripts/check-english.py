@@ -22,7 +22,13 @@ refs=0
 for rel,baseline in expected.items():
  p=D/rel;t=html.parse(str(p));current=json.loads(json.dumps(signature(p)))
  current['meta'].sort(key=str);baseline['meta'].sort(key=str)
- assert current==baseline,'English metadata, body or schema changed: '+rel
+ if rel=='how-to-apostille.html':
+  # Collection content comes from validated article records; keep its SEO metadata frozen.
+  from check_apostille_listing import validate_apostille_listing
+  validate_apostille_listing()
+  assert current['meta']==baseline['meta'],'Listing SEO metadata changed: '+rel
+ else:
+  assert current==baseline,'English metadata, body or schema changed: '+rel
  assert t.getroot().get('lang')=='en',rel
  assert not t.xpath('//link[@hreflang] | //*[contains(@class,"language-switcher")]'),rel
  assert not re.search(r'(?:language\.js|languages\.css|arabic\.css|/i18n/)',p.read_text()),rel

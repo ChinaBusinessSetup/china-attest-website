@@ -1,8 +1,10 @@
 {
-  "police-clearance.html": {
-    "description_id": "1104"
+  "china-police-certificate.html": {
+    "description_id": "1104",
+    "name": "China Police Certificate Service for Foreigners",
+    "serviceType": "China Police Certificate Service"
   },
-  "authentication.html": {
+  "document-authentication.html": {
     "description_id": "1105"
   },
   "degree-verification.html": {

@@ -9,6 +9,7 @@ from breadcrumb_schema import add_breadcrumb_schema
 from entity_schema import add_entity_schema
 from review_policy import apply_review_policy,patch_review_redirects
 from build_discovery import build_discovery_files
+from build_apostille_listing import build_apostille_listing
 ROOT=Path(__file__).resolve().parents[1];D=ROOT/'dist';S=ROOT/'scripts'
 
 def page_equivalent(left, right):
@@ -27,6 +28,7 @@ def page_equivalent(left, right):
  return normalized(left)==normalized(right)
 
 original_html={p:p.read_bytes() for p in D.rglob('*.html')}
+build_apostille_listing()
 
 for source in S.glob('*-guide-source.html'):
  city=source.name.removesuffix('-guide-source.html')

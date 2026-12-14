@@ -57,6 +57,8 @@ def add_breadcrumb_schema(t,page):
   entry={'@type':'ListItem','position':position,'name':name}
   if position==len(items):
    if item.get('aria-current')!='page' or item.xpath('.//a'):raise ValueError('Final breadcrumb must be the unlinked current page: '+str(page))
+   if page.relative_to(DIST).as_posix()=='china-police-certificate.html':
+    entry['item']=ORIGIN+'/china-police-certificate.html'
    if page.relative_to(DIST).as_posix()=='china-police-clearance-certificate-for-foreigners.html':
     canonical=t.xpath('//head/link[@rel="canonical"]/@href')
     expected=ORIGIN+'/china-police-clearance-certificate-for-foreigners.html'

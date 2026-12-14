@@ -44,6 +44,6 @@ def add_entity_schema(t,page):
   description=CAT[key]
   canonical=t.xpath('//head/link[@rel="canonical"]/@href')
   if len(canonical)!=1 or not canonical[0].startswith(ORIGIN+'/'):raise ValueError('Service needs its own production Canonical: '+rel)
-  graph=[{'@type':'Service','@id':canonical[0]+'#service','name':name,'serviceType':name,'url':canonical[0],'description':description,'provider':{'@id':ORG}}]
+  graph=[{'@type':'Service','@id':canonical[0]+'#service','name':SERVICES[source].get('name',name),'serviceType':SERVICES[source].get('serviceType',name),'url':canonical[0],'description':description,'provider':{'@id':ORG}}]
  if graph:
   etree.SubElement(t.find('head'),'script',{'type':'application/ld+json','data-entity-schema':'v69'}).text=json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False).replace('<','\\u003c')

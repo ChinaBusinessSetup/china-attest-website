@@ -4,7 +4,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       }
     ],
     "current": "About"
@@ -14,25 +14,29 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
-        "label": "Guides",
+        "label": "How To",
         "target": "blog.html"
+      },
+      {
+        "label": "Apostille Guide",
+        "target": "how-to-apostille.html"
       }
     ],
     "current": "How to Get an Apostille in China: Documents, Requirements and Process"
   },
-  "authentication.html": {
+  "document-authentication.html": {
     "type": "service",
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Services",
-        "target": "index.html#services"
+        "target": "/#services"
       }
     ],
     "current": "Apostille & Authentication"
@@ -42,7 +46,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       }
     ],
     "current": "Guides"
@@ -52,7 +56,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Guides",
@@ -66,7 +70,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       }
     ],
     "current": "Contact"
@@ -76,11 +80,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Services",
-        "target": "index.html#services"
+        "target": "/#services"
       }
     ],
     "current": "Degree Verification"
@@ -90,11 +94,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Beijing",
@@ -103,7 +107,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -118,11 +122,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Changsha",
@@ -131,7 +135,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -146,11 +150,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Chengdu",
@@ -159,7 +163,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -174,11 +178,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Chongqing",
@@ -187,7 +191,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -202,11 +206,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Dalian",
@@ -215,7 +219,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -230,11 +234,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Guangzhou",
@@ -243,7 +247,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -258,11 +262,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Hangzhou",
@@ -271,7 +275,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -286,11 +290,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Huizhou",
@@ -299,7 +303,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -314,11 +318,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Other Cities"
@@ -328,11 +332,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Sanya",
@@ -341,7 +345,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -356,11 +360,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Shanghai",
@@ -369,7 +373,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -384,11 +388,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Shenyang",
@@ -397,7 +401,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -412,11 +416,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Shenzhen",
@@ -425,7 +429,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -440,11 +444,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Suzhou",
@@ -453,7 +457,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -468,11 +472,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Tianjin",
@@ -481,7 +485,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -496,11 +500,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Wuhan",
@@ -509,7 +513,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -524,11 +528,11 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Police Clearance",
-        "target": "police-clearance.html"
+        "target": "china-police-certificate.html"
       }
     ],
     "current": "Xiamen",
@@ -537,7 +541,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "City Guides",
@@ -548,25 +552,25 @@
     }
   },
   "how-to-apostille.html": {
-    "type": "guide",
+    "type": "collection",
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
-        "label": "Guides",
+        "label": "How To",
         "target": "blog.html"
       }
     ],
-    "current": "How to Apply for an Apostille in China"
+    "current": "Apostille Guide"
   },
   "how-to-degree-verification.html": {
     "type": "guide",
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Guides",
@@ -580,7 +584,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Guides",
@@ -594,7 +598,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Guides",
@@ -608,7 +612,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       }
     ],
     "current": "What a China Police Clearance Certificate Looks Like",
@@ -617,7 +621,7 @@
       "ancestors": [
         {
           "label": "Home",
-          "target": "index.html"
+          "target": "/"
         },
         {
           "label": "Guides",
@@ -627,26 +631,26 @@
       "current": "China Police Certificate Samples"
     }
   },
-  "police-clearance.html": {
+  "china-police-certificate.html": {
     "type": "service",
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Services",
-        "target": "index.html#services"
+        "target": "/#services"
       }
     ],
-    "current": "China Police Clearance Certificate"
+    "current": "China Police Certificate"
   },
   "review-academic.html": {
     "type": "review_detail",
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -660,7 +664,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -674,7 +678,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -688,7 +692,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -702,7 +706,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -716,7 +720,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -730,7 +734,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -744,7 +748,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -758,7 +762,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -772,7 +776,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -786,7 +790,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -800,7 +804,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -814,7 +818,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -828,7 +832,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -842,7 +846,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -856,7 +860,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -870,7 +874,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -884,7 +888,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -898,7 +902,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -912,7 +916,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -926,7 +930,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -940,7 +944,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -954,7 +958,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -968,7 +972,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -982,7 +986,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -996,7 +1000,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1010,7 +1014,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1024,7 +1028,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1038,7 +1042,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1052,7 +1056,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1066,7 +1070,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1080,7 +1084,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1094,7 +1098,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1108,7 +1112,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1122,7 +1126,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1136,7 +1140,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1150,7 +1154,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1164,7 +1168,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1178,7 +1182,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1192,7 +1196,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1206,7 +1210,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1220,7 +1224,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1234,7 +1238,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1248,7 +1252,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1262,7 +1266,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1276,7 +1280,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1290,7 +1294,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1304,7 +1308,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1318,7 +1322,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1332,7 +1336,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1346,7 +1350,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1360,7 +1364,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1374,7 +1378,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1388,7 +1392,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       },
       {
         "label": "Reviews",
@@ -1402,7 +1406,7 @@
     "ancestors": [
       {
         "label": "Home",
-        "target": "index.html"
+        "target": "/"
       }
     ],
     "current": "Reviews"

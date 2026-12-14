@@ -74,7 +74,7 @@ def build():
    for e in t.xpath('//link[@hreflang]'):e.getparent().remove(e)
    ol=t.xpath('//nav[@class="breadcrumb-nav"]/ol')[0]
    for child in list(ol):ol.remove(child)
-   ol.append(html.fragment_fromstring('<li><a href="index.html">Home</a></li>'))
+   ol.append(html.fragment_fromstring('<li><a href="/">Home</a></li>'))
    ol.append(html.fragment_fromstring('<li><span class="breadcrumb-separator" aria-hidden="true">/</span><a href="blog.html">Guides</a></li>'))
    li=etree.SubElement(ol,'li',{'aria-current':'page'});etree.SubElement(li,'span',{'class':'breadcrumb-separator','aria-hidden':'true'}).text='/';etree.SubElement(li,'span',{'class':'breadcrumb-label'}).text=label
    for e in t.xpath('//script[@data-breadcrumb-schema]'):e.getparent().remove(e)
